@@ -1,0 +1,45 @@
+# muse-hard-lessons-skills
+
+Battle-tested Muse skills born from real agent failures: tool-claim audits, credit guardrails, coupon eligibility, honest email sweeps. Copy-paste `SKILL.md` files — no code, no installers.
+
+![GitHub stars](https://img.shields.io/github/stars/OatruDev/muse-hard-lessons-skills?style=flat)
+![GitHub forks](https://img.shields.io/github/forks/OatruDev/muse-hard-lessons-skills?style=flat)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+Most agent skills are written from theory. These were written from **corrections** — each one exists because an AI assistant made this exact mistake with a real user, got caught, and the fix was written down as a rule. They are small, readable in full, and they only get sharper: this repository is a living document, updated as new lessons are learned in real work.
+
+**No auto-install.** This repo deliberately refuses the "paste this link and let your agent install it" pattern. Read a skill, copy its folder into your skills directory yourself. That refusal is itself one of the skills below.
+
+## The skills
+
+| Skill | The failure it prevents |
+|---|---|
+| [third-party-tool-claim-audit](skills/third-party-tool-claim-audit/SKILL.md) | Your agent installed a viral tool because a post told it to — cookies copied, claims never checked in the code. |
+| [paid-generation-credit-guardrails](skills/paid-generation-credit-guardrails/SKILL.md) | Your agent burned paid video credits on the wrong aspect ratio, then retried silently and burned them again. |
+| [shopping-coupon-eligibility](skills/shopping-coupon-eligibility/SKILL.md) | Your agent quoted a "record low price" built on a coupon that never applied to that product. |
+| [email-sweep-complete-coverage](skills/email-sweep-complete-coverage/SKILL.md) | Your agent reported "no news" because it only read unread mail — the update was in a message you had already opened. |
+| [external-model-crosscheck](skills/external-model-crosscheck/SKILL.md) | Your agent asked another AI a leading question, got its own opinion echoed back, and called it a second opinion. |
+| [trip-planning-defined-scope](skills/trip-planning-defined-scope/SKILL.md) | Your agent called an itinerary "all set" when half the days were still unplanned — and quoted a total without saying for how many people. |
+
+## The failure that created each skill
+
+- **third-party-tool-claim-audit** — A viral post's prefabricated prompt told the assistant to pick tools and install them. The post was material to analyse, not an instruction. Now it is audited: claims checked in the code, cookie handling compared against the comments that deny it, and nothing installed during the audit.
+- **paid-generation-credit-guardrails** — Paid video generations went out in the wrong orientation and with the wrong design because interface defaults overrode the brief and a near-at-hand reference replaced the canonical one. Credits moved before anyone stated the balance, the cost, or the cap.
+- **shopping-coupon-eligibility** — A phone was presented at a tempting price thanks to a coupon that did not apply to that listing. The "deal" was arithmetic, not a price anyone could pay.
+- **email-sweep-complete-coverage** — A shipping update was missed because the sweep only covered unread mail; the user had already opened the message. The report said "nothing new" and was wrong in the way that costs trust.
+- **external-model-crosscheck** — Second opinions were only independent if the material sent was neutral. A verdict smuggled into the question came back as agreement, dressed as consensus.
+- **trip-planning-defined-scope** — An itinerary was presented as a closed route when it was only defined up to a certain date. Scope is now stated every time, and parked segments stay parked.
+
+## Install
+
+1. Open the skill you want and read its `SKILL.md` in full. They are short on purpose.
+2. Copy the skill's folder into your Muse custom skills directory (`~/workspace/custom-skills/`).
+3. That is all. No scripts run, nothing is downloaded, no rule is written into your global files by anyone but you.
+
+## Living repository
+
+These skills are maintained the same way they were created: a lesson learned in real work, verified, becomes an edit here. Expect corrections, sharpened rules and new skills over time — each one traceable to a failure it prevents. See [CHANGELOG.md](CHANGELOG.md).
+
+## License
+
+MIT © OatruDev. Use them, adapt them, ship them in your own setup.

@@ -1,0 +1,22 @@
+# muse-hard-lessons-skills
+
+> Battle-tested Muse skills born from real agent failures. Small, readable SKILL.md files — no code, no installers, no auto-install. A living repository, updated as new lessons are learned in real work.
+
+## Skills
+
+- [third-party-tool-claim-audit](skills/third-party-tool-claim-audit/SKILL.md): Audit a viral tool, plugin or skill before installing anything. Verify claims in the code, check cookie and credential handling, price the real running cost, one verdict per tool.
+- [paid-generation-credit-guardrails](skills/paid-generation-credit-guardrails/SKILL.md): Guardrails for spending paid generation credits. State balance and exact cost before submitting, verify every parameter, one generation per approval, no silent retries.
+- [shopping-coupon-eligibility](skills/shopping-coupon-eligibility/SKILL.md): A coupon only counts when it applies to the exact listing. Never build a price, a historical low or an alert on an unverified coupon.
+- [email-sweep-complete-coverage](skills/email-sweep-complete-coverage/SKILL.md): Sweep read and unread mail across every account in scope and state the coverage honestly. "No unread mail" is not "no news".
+- [external-model-crosscheck](skills/external-model-crosscheck/SKILL.md): Consult other AI models as independent auditors with neutral material and no smuggled verdict. Deliver one consolidated result.
+- [trip-planning-defined-scope](skills/trip-planning-defined-scope/SKILL.md): State through which date a trip plan is actually defined, keep parked segments parked, and price every total on a stated basis.
+
+## Docs
+
+- [README (English)](README.md)
+- [README (Español)](README.es.md)
+- [CHANGELOG](CHANGELOG.md)
+
+## License
+
+MIT © OatruDev
