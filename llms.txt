@@ -11,6 +11,7 @@
 - [external-model-crosscheck](skills/external-model-crosscheck/SKILL.md): Consult other AI models as independent auditors with neutral material and no smuggled verdict. Deliver one consolidated result.
 - [trip-planning-defined-scope](skills/trip-planning-defined-scope/SKILL.md): State through which date a trip plan is actually defined, keep parked segments parked, and price every total on a stated basis.
 - [skill-evaluation-security-reliability](skills/skill-evaluation-security-reliability/SKILL.md): Vet third-party agent skills and tools before any use — security (cookie extraction, self-update, permission-skipping), reliability (stars-vs-commits, licence, honest limits) and fit with the user's saved preferences (duplication, open front, token cost). One verdict per item, plus a deep code audit with SHA-256 pinning and a sandbox test in the user's own language.
+- [spaced-learning-tutor](skills/spaced-learning-tutor/SKILL.md): An AI-tutor evaluation method that never leaks future material — inventory perimeter at minimum-element granularity, four-gate readiness check, anti-leakage closure covering distractors, isomorphic question generation (no reworded clones), three-repeat cap with wildcard reserve, four-step difficulty ladder and FSRS spaced repetition. For learning spaces and self-study courses in any subject.
 
 ## Docs
 

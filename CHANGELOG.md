@@ -3,6 +3,17 @@
 This repository is a living document. Every entry below traces back to a lesson
 learned in real work and verified before it was written down.
 
+## v1.2.0 — 2026-12-26
+
+- New skill: **spaced-learning-tutor**. Born from a learning space whose
+  evaluations kept failing their learner: identical questions on every retry,
+  "new" questions that were reworded old ones, a deterministic review set —
+  and a question using SO-RA before the syllable RA had been studied. The
+  skill fixes the evaluation discipline: inventory perimeter at
+  minimum-element granularity, a four-gate readiness check, anti-leakage
+  closure that watches distractors, isomorphic generation, a three-repeat
+  cap, and FSRS. It will keep being polished as the space is used.
+
 ## v1.1.0 — 2026-12-26
 
 - New skill: **skill-evaluation-security-reliability**. Born from a day of

@@ -21,6 +21,7 @@ Most agent skills are written from theory. These were written from **corrections
 | [external-model-crosscheck](skills/external-model-crosscheck/SKILL.md) | Your agent asked another AI a leading question, got its own opinion echoed back, and called it a second opinion. |
 | [trip-planning-defined-scope](skills/trip-planning-defined-scope/SKILL.md) | Your agent called an itinerary "all set" when half the days were still unplanned — and quoted a total without saying for how many people. |
 | [skill-evaluation-security-reliability](skills/skill-evaluation-security-reliability/SKILL.md) | Your agent adopted a stranger's skill because it had 100k stars — and never noticed it copied browser cookies, updated itself, or missed attacks written in your own language. |
+| [spaced-learning-tutor](skills/spaced-learning-tutor/SKILL.md) | Your AI tutor quizzed you on a word containing a syllable you had never studied — and every question after that one lost your trust. |
 
 ## The failure that created each skill
 
@@ -31,6 +32,7 @@ Most agent skills are written from theory. These were written from **corrections
 - **external-model-crosscheck** — Second opinions were only independent if the material sent was neutral. A verdict smuggled into the question came back as agreement, dressed as consensus.
 - **trip-planning-defined-scope** — An itinerary was presented as a closed route when it was only defined up to a certain date. Scope is now stated every time, and parked segments stay parked.
 - **skill-evaluation-security-reliability** — Round after round of viral "must-have" repos turned out to be cookie copiers, one-commit dumps wearing thousands of stars, or systems the user already had natively. The survivors of one round were then code-audited end to end — and the best tool of the batch still missed a malicious instruction written in the user's own language. Vetting is now a protocol: security, reliability and user fit, one verdict per item, and a sandbox deep audit with hash pinning for anything that earns adoption.
+- **spaced-learning-tutor** — A learning space kept breaking its own evaluations: the same questions on every retry, "new" questions that were the old ones reworded, a review mode that served the identical set session after session — and finally a question using SO-RA before the syllable RA had ever been studied. The fix is an evaluation discipline: an inventory perimeter audited at syllable granularity, a four-gate readiness check, an anti-leakage rule that watches the distractors, isomorphic generation instead of clones, a three-repeat cap, and FSRS underneath.
 
 ## Install
 
