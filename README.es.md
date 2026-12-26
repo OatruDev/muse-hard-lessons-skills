@@ -16,6 +16,7 @@ La mayoría de las skills se escriben desde la teoría. Estas se escribieron des
 | [email-sweep-complete-coverage](skills/email-sweep-complete-coverage/SKILL.md) | Tu agente dijo "sin novedades" porque solo leyó el correo no leído; la novedad estaba en un mensaje ya abierto. |
 | [external-model-crosscheck](skills/external-model-crosscheck/SKILL.md) | Tu agente preguntó a otra IA con la respuesta sugerida, recibió su propia opinión de vuelta y lo llamó segunda opinión. |
 | [trip-planning-defined-scope](skills/trip-planning-defined-scope/SKILL.md) | Tu agente llamó "cerrado" a un itinerario definido solo hasta cierta fecha, y dio un total sin decir para cuántas personas era. |
+| [skill-evaluation-security-reliability](skills/skill-evaluation-security-reliability/SKILL.md) | Tu agente adoptó la skill de un desconocido porque tenía 100k estrellas, sin notar que copiaba cookies, se autoactualizaba o no detectaba ataques escritos en tu idioma. |
 
 ## Instalación
 

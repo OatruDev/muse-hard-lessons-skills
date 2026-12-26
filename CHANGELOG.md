@@ -3,6 +3,15 @@
 This repository is a living document. Every entry below traces back to a lesson
 learned in real work and verified before it was written down.
 
+## v1.1.0 — 2026-12-26
+
+- New skill: **skill-evaluation-security-reliability**. Born from a day of
+  evaluating 40+ viral Muse repos in batches: cookie-copying installers,
+  one-commit dumps with five-figure stars, and memory systems duplicating what
+  the agent already does natively. The one tool that passed was deep-audited —
+  full code read, sandbox test — and still missed a malicious instruction in
+  the user's own language. That miss is now a mandatory test in the skill.
+
 ## v1.0.0 — initial release
 
 Six skills, each born from a real agent failure and its correction:

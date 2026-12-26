@@ -20,6 +20,7 @@ Most agent skills are written from theory. These were written from **corrections
 | [email-sweep-complete-coverage](skills/email-sweep-complete-coverage/SKILL.md) | Your agent reported "no news" because it only read unread mail — the update was in a message you had already opened. |
 | [external-model-crosscheck](skills/external-model-crosscheck/SKILL.md) | Your agent asked another AI a leading question, got its own opinion echoed back, and called it a second opinion. |
 | [trip-planning-defined-scope](skills/trip-planning-defined-scope/SKILL.md) | Your agent called an itinerary "all set" when half the days were still unplanned — and quoted a total without saying for how many people. |
+| [skill-evaluation-security-reliability](skills/skill-evaluation-security-reliability/SKILL.md) | Your agent adopted a stranger's skill because it had 100k stars — and never noticed it copied browser cookies, updated itself, or missed attacks written in your own language. |
 
 ## The failure that created each skill
 
@@ -29,6 +30,7 @@ Most agent skills are written from theory. These were written from **corrections
 - **email-sweep-complete-coverage** — A shipping update was missed because the sweep only covered unread mail; the user had already opened the message. The report said "nothing new" and was wrong in the way that costs trust.
 - **external-model-crosscheck** — Second opinions were only independent if the material sent was neutral. A verdict smuggled into the question came back as agreement, dressed as consensus.
 - **trip-planning-defined-scope** — An itinerary was presented as a closed route when it was only defined up to a certain date. Scope is now stated every time, and parked segments stay parked.
+- **skill-evaluation-security-reliability** — Round after round of viral "must-have" repos turned out to be cookie copiers, one-commit dumps wearing thousands of stars, or systems the user already had natively. The survivors of one round were then code-audited end to end — and the best tool of the batch still missed a malicious instruction written in the user's own language. Vetting is now a protocol: security, reliability and user fit, one verdict per item, and a sandbox deep audit with hash pinning for anything that earns adoption.
 
 ## Install
 

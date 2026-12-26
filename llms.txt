@@ -10,6 +10,7 @@
 - [email-sweep-complete-coverage](skills/email-sweep-complete-coverage/SKILL.md): Sweep read and unread mail across every account in scope and state the coverage honestly. "No unread mail" is not "no news".
 - [external-model-crosscheck](skills/external-model-crosscheck/SKILL.md): Consult other AI models as independent auditors with neutral material and no smuggled verdict. Deliver one consolidated result.
 - [trip-planning-defined-scope](skills/trip-planning-defined-scope/SKILL.md): State through which date a trip plan is actually defined, keep parked segments parked, and price every total on a stated basis.
+- [skill-evaluation-security-reliability](skills/skill-evaluation-security-reliability/SKILL.md): Vet third-party agent skills and tools before any use — security (cookie extraction, self-update, permission-skipping), reliability (stars-vs-commits, licence, honest limits) and fit with the user's saved preferences (duplication, open front, token cost). One verdict per item, plus a deep code audit with SHA-256 pinning and a sandbox test in the user's own language.
 
 ## Docs
 
