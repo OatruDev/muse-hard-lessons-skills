@@ -3,6 +3,24 @@
 This repository is a living document. Every entry below traces back to a lesson
 learned in real work and verified before it was written down.
 
+## v1.4.0 — 2026-12-27
+
+- **spaced-learning-tutor** updated to its hardened version, previously kept
+  local while its publication was pending the owner's decision. The repeat
+  cap is now counted per question family (fingerprinted by stem + ordered
+  options), not per variant — counted per variant, the cap limited nothing.
+  Exposures are recorded at issue time, the FSRS card hangs from the
+  objective rather than the question (with 2–3 families per objective, so a
+  review can outlive the cap), prerequisites close only by strong pass
+  (≥4 of 5), never by capsule, and the difficulty ladder promotes only on a
+  strong pass (≥80%). The inventory gate now states explicitly that it has
+  no exceptions for lack of material, the learner's-rule hierarchy is
+  written out in full — including the wildcard reserve kept as an explicit
+  exception despite external objection — and the skill gains a validated
+  assembly order (readiness in shadow mode first, then exposures/families,
+  then variants, then cooldown topic by topic) with its minimum
+  verification: 16 gate combinations and 400 composed sessions.
+
 ## v1.3.0 — 2026-12-27
 
 - New skill: **mtg-judge**. An expert Magic: The Gathering judge born from a
