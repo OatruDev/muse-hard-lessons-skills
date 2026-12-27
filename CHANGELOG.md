@@ -3,6 +3,25 @@
 This repository is a living document. Every entry below traces back to a lesson
 learned in real work and verified before it was written down.
 
+## v1.3.0 — 2026-12-27
+
+- New skill: **mtg-judge**. An expert Magic: The Gathering judge born from a
+  working judge agent and three corrections its owner made in real use. It
+  rules only from the official documents — the Comprehensive Rules taken from
+  magic.wizards.com/en/rules, and the most recent Tournament Rules and
+  Infraction Procedure Guide filtered from wpn.wizards.com/en/rules-documents
+  (verified current at publication: CR effective 2026-11-06, MTR effective
+  2026-02-27, IPG effective 2024-09-23) — never from memory or a bundled PDF.
+  Every consultation is an isolated body: no card, photo, board state, format
+  or REL is dragged in from the previous question, and a card explanation
+  (Type 1) stands alone while optionally embedding a photo identification
+  (Type 4) inside the same consultation. Cards are accepted by their printed
+  name in any language — Spanish, German, Italian, Japanese — detected and
+  resolved multilingually through Scryfall to the English Oracle that
+  governs, so nobody has to find the English name of their own card first.
+  Conclusion first, explanation after, exact rule citations last, and no
+  invented Oracle text, rules or penalties.
+
 ## v1.2.0 — 2026-12-26
 
 - New skill: **spaced-learning-tutor**. Born from a learning space whose
