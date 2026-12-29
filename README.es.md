@@ -19,6 +19,7 @@ La mayoría de las skills se escriben desde la teoría. Estas se escribieron des
 | [skill-evaluation-security-reliability](skills/skill-evaluation-security-reliability/SKILL.md) | Tu agente adoptó la skill de un desconocido porque tenía 100k estrellas, sin notar que copiaba cookies, se autoactualizaba o no detectaba ataques escritos en tu idioma. |
 | [spaced-learning-tutor](skills/spaced-learning-tutor/SKILL.md) | Tu tutor de IA te examinó de una palabra con una sílaba que nunca habías estudiado, y todas las preguntas siguientes perdieron tu confianza. |
 | [mtg-judge](skills/mtg-judge/SKILL.md) | Tu agente de reglas falló de memoria, arrastró la carta de tu pregunta anterior al fallo siguiente y te obligó a buscar primero el nombre en inglés de tu propia carta en español. |
+| [idea-discriminator](skills/idea-discriminator/SKILL.md) | Tu evaluador de ideas sentenció un negocio con cifras inventadas, llamó «ilegal» a una actividad regulada, no nombró ni un competidor — y su X/10 salió de una corazonada, no de una rúbrica. |
 
 ## Instalación
 

@@ -3,6 +3,67 @@
 This repository is a living document. Every entry below traces back to a lesson
 learned in real work and verified before it was written down.
 
+## v1.6.0 — 2026-12-30
+
+- New skill: **idea-discriminator**. A brutally honest business-idea
+  evaluator, born from a working evaluator prompt that was field-tested on
+  five business ideas and failed in ways its confidence concealed: it
+  predicted churn timelines with no data behind them, declared a
+  home-cooking marketplace "illegal" when the applicable Spanish regulation
+  (RD 1021/2022) permits home food production under requirements, named no
+  existing competitor even where the product already existed, and produced
+  its X/10 scores with no rubric underneath. The test results were
+  cross-checked by two independent models given the raw data with no
+  verdict attached; both caught the same failures. The rebuilt evaluator
+  scores from a weighted rubric — Problem 25%, Market 20%, Competition 15%,
+  Monetisation 25%, Execution 15% — with 2/5/8 anchors per criterion, a
+  hard cap of 3 when Problem or Monetisation score 2 or less or the core
+  promise cannot be delivered as stated, a Competition ceiling of 5 until a
+  real competitor is named or the gap is marked unverified, unit economics
+  per sale with VAT stripped out, and every figure labelled fact,
+  hypothesis or unverified. Regulated is never equated with prohibited, and
+  the score cannot be moved by insistence — only by new data or an admitted
+  error. Published in English, with the evaluator answering in the user's
+  language and its closing question kept verbatim in English and in the
+  original Spanish.
+
+## v1.5.0 — 2026-12-28
+
+- **spaced-learning-tutor** grows from an evaluation discipline into a full
+  teaching-and-grading system, after the learning space it was born in kept
+  failing its learner in new places. The inventory gate now runs per
+  **taught item**, not per lesson or syllabus: every bank question is tagged
+  with the exact items it requires — stem, answer and distractors — taken
+  from the real body of completed lessons, and a question that requires one
+  untaught item is parked until a lesson teaches it. (The failure this
+  prevents: a bank written from a module's Can-do list served a review
+  question about a waiter's sentence that had never been presented in
+  class.) Written answers are no longer graded by exact string match: each
+  item carries an accepted-spelling set derived from its source form — in
+  romaji, macron and decomposed spellings are equivalent only where the
+  kana marks a long vowel, never a short vowel for a long one — under a
+  strict "almost" band (one Damerau edit, long words only, never on the
+  assessed morpheme, never on long-vowel or doubled-consonant differences),
+  while code gets no normalisation at all and is graded by behaviour in a
+  sandbox with expected-vs-obtained feedback. Failed items return exactly
+  once, unscored, at the end of the session; learner claims about rejected
+  answers go to an immutable log for tutor review, never self-approved.
+  Evaluation becomes a formative cycle: failures are classified by type
+  with automatic consequences (FSRS rescheduling, leech counting, a
+  suggested micro-capsule), hint use is recorded per item, and mastery is
+  anchored to help — mostly-assisted answers cap an objective at Familiar
+  however high the score. Lessons gain their own arc (readiness, plain
+  objective, real context, recognition, distinguishing, guided then free
+  production, checkable mini-task), a cap of 4 new items per lesson, a
+  two-strike failure protocol that drops a rung instead of repeating the
+  same card, recognition-only status for context-only material, prepared
+  second presentations for leeches, and an evidence base written into the
+  skill: spacing pays for vocabulary far more than for grammar, input
+  precedes output at low level, audio is the primary support in beginner
+  Japanese with romaji as withdrawable scaffolding, and classroom
+  distributed practice (d ≈ 0.54) rewards fewer, better-spaced
+  re-exposures over drilling.
+
 ## v1.4.0 — 2026-12-27
 
 - **spaced-learning-tutor** updated to its hardened version, previously kept
