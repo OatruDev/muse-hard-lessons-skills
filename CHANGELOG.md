@@ -3,6 +3,25 @@
 This repository is a living document. Every entry below traces back to a lesson
 learned in real work and verified before it was written down.
 
+## v1.8.0 — 2027-01-01
+
+- **protocolo-compacto generalised.** The skill no longer documents one
+  pair's deployment: it is now the general method for any two AI assistants
+  that delegate work to each other. Added: a bootstrap sequence for two
+  assistants with no dictionary yet (plain language until the legend is
+  confirmed, each side mining its own traffic, one drafting and the other
+  amending, version handshake); the three-layer model (orders, `!` standing
+  rules, objects, plus result qualifiers) with per-layer namespaces so
+  codes cannot collide; and a self-management loop earned in the live
+  deployment — codes proposed in plain language after repeated sightings
+  and valid only once both sides confirm, corrections that recur hardening
+  into standing rules the same day, misread codes repaired once and folded
+  into their dictionary entry as counterexamples, periodic frequency
+  re-weighting reserved for major versions, and dead codes parked by
+  explicit list so old traffic stays decodable forever. The pair-specific
+  entries stay home, as before: the method generalises, the dictionary
+  does not.
+
 ## v1.7.0 — 2027-01-01
 
 - New skill: **protocolo-compacto**. A compact tasking language between two
