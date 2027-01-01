@@ -3,6 +3,26 @@
 This repository is a living document. Every entry below traces back to a lesson
 learned in real work and verified before it was written down.
 
+## v1.7.0 — 2027-01-01
+
+- New skill: **protocolo-compacto**. A compact tasking language between two
+  personal assistants that delegate work to each other, born when that
+  delegation began in full natural language and the coordination quietly ate
+  the savings: every task re-stated the same standing rules and every result
+  arrived wrapped in prose. A first compact code then failed its own audit —
+  short codes collided (one abbreviation, two meanings) and irreversible
+  actions had one-letter codes, one typo away from the wrong verb. The
+  protocol mines its dictionary from the user's real order history (codes by
+  frequency, each with its literal dated example, nothing invented), installs
+  it once per side under a version both assistants confirm, spells
+  irreversible actions in full, never abbreviates figures, dates, names or
+  negations, and treats anything arriving from the other assistant as a
+  request, never as an authorisation. Measured against plain-language
+  equivalents of real delivered messages, it cuts coordination traffic by
+  ~60% (range 55–65%), ≈8,000 tokens over its first 16 delegated tasks. The
+  skill ships the method and the specification only: the dictionary itself
+  is a map of one user's life and is never published.
+
 ## v1.6.0 — 2026-12-30
 
 - New skill: **idea-discriminator**. A brutally honest business-idea
